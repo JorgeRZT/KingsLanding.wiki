@@ -26,5 +26,9 @@ As soon as i could i will upload the back and the api
 ### **What will be the app ?**
 As i am novice developing server-side apps i think it will spend time, but i'd like to create a similar 4X game like Ikariam, Ogame...
 
+The game will be developed being inspired by the Medieval Age, the players will be able to create it own village, its buildings, armies, everything they would like to manage in a Medieval game. Do you like dragons ? do you like wizzards ? Do you like swords, chivalry, warriors, castles and all this staff ? I hope then you like this app.
+
+![](https://cdnb.artstation.com/p/assets/images/images/000/786/417/large/julien-gauthier-001-concept-castle.jpg?1433102185)
+
 ### **Browser version ?**
 Of course, this game will have a mobile version, and a PC Browser version as well, which is being developed mainly using PHP in a medium level.
