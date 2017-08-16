@@ -11,14 +11,14 @@
 
 _The Back-end part is (or will be) uploaded (soon)._
 
-### **¿What does the app do?**
+### **What does the app do?**
 When you open the app, it looks for a guid (UUID in Android) stored in your app preferences. In case you dont have it (it means you have just installed the app) it creates a GUID for you, and register automatically in the game database, which is hosted in a server.
 
 _All the comunications are done using XMLHttpRequest and CORS._
 
 The back-end is developed using PHP, and I'm developing a REST api, the one which is going to be used for this Android app.
 
-### **¿Where is the Back?**
+### **Where is the Back?**
 As soon as i could i will upload the back and the api
 
 ### **What will be the app ?**
