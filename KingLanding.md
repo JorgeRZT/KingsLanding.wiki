@@ -1,3 +1,5 @@
+![](http://img11.deviantart.net/9a6d/i/2012/345/c/5/end_of_the_sea_by_xiaoxinart-d5nq1eb.jpg)
+
 **KingLanding** is an Android app in development. This App tries to get close to a 4x or resource management game server-side, using a great variety of languages an techniques like:
 
 * Javascript
